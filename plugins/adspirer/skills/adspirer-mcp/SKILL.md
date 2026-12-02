@@ -49,7 +49,7 @@ Step 2 - execute. Use an exact `tool_name` from step 1.
 {
   "action": "execute",
   "tool_name": "list_tiktok_campaigns",
-  "arguments": { "advertiser_id": "7012345678901234567" }
+  "arguments": { "advertiser_id": "12345" }
 }
 ```
 
